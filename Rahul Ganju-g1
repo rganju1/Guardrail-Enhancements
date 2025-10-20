@@ -1,0 +1,33 @@
+# Guardrail Layer Enhancements 🚀
+
+A set of feature enhancements and improvements for **Guardrail Layer**, focusing on advanced redaction, role-based access control (RBAC), audit logging, UI/UX improvements, and extended database support.
+
+---
+
+## 📌 Project Goals
+
+- **Custom Redaction Rules** – Define field-specific or pattern-based redactions, with conditional redaction based on user roles.
+- **Role-Based Access Control (RBAC)** – Granular access for admins, users, and external apps.
+- **Audit Logging** – Track queries, redactions, and connection attempts for monitoring and security.
+- **Extended Database Support** – Add compatibility for SQLite, MariaDB, and other popular databases.
+- **UI/UX Enhancements** – Improve dashboards and visualizations for redactions and policies.
+- **Integration Options** – Connect Guardrail Layer with analytics tools, AI platforms, or notification systems.
+- **Performance & Scalability** – Optimize for high-query environments and multi-tenant setups.
+
+---
+
+## 🛠 Tech Stack
+
+- **Frontend:** React, TypeScript, TailwindCSS, Vite
+- **Backend:** Node.js, Express, Prisma
+- **Database:** PostgreSQL (with potential support for others)
+- **Deployment:** Docker Compose
+
+---
+
+## ⚡ Quick Start
+
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/YOUR_USERNAME/guardrail-layer-enhancements.git
+   cd guardrail-layer-enhancements
